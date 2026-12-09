@@ -1,0 +1,42 @@
+
+body{
+    font-family: Calibri, sans-serif;
+    font-size: 14px;
+}
+#top-menu-bar {
+  text-align: center;
+  background-color: #334455;
+  color: #fff;
+  padding: 5px;
+  font-weight: bold;   
+}
+#top-menu-bar li {
+  display: inline;
+  padding: 0;
+}
+#top-menu-bar a {
+  text-decoration: none;
+  padding: 0 15px 0 15px;
+  color: #fff;
+}
+#top-menu-bar a:visited {
+  color: #fff;
+}
+#top-menu-bar a:hover {
+  color: #334455;
+  background: #fff;
+}
+.experience summary {
+  cursor: pointer;
+}
+.experience summary h2 {
+  display: inline;
+}
+table {
+  border-collapse: collapse;
+  width: 50%;
+}
+td, th {
+  border: 1px solid #000;
+  padding: 5px;
+}
