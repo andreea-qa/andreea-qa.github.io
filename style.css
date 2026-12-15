@@ -29,7 +29,7 @@ body{
 .experience summary {
   cursor: pointer;
 }
-.experience summary h2 {
+.experience summary h3 {
   display: inline;
 }
 table {
