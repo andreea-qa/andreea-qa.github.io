@@ -50,6 +50,12 @@ a {
   color: var(--accent);
 }
 
+.linkedin-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
 /* Scroll progress */
 .progress {
   position: fixed;
